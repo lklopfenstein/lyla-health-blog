@@ -1,8 +1,8 @@
 {
-  "totalPageViews": 39,
-  "uniqueVisitors": 22,
+  "totalPageViews": 40,
+  "uniqueVisitors": 23,
   "byPath": {
-    "/": 27,
+    "/": 28,
     "/posts/2026-05-28-god-you-know-best-may-27-2026": 2,
     "/admin": 3,
     "/posts/2025-10-25-home-home-october-26-2025": 1,
@@ -18,9 +18,14 @@
     "2026-06-12": 9,
     "2026-06-18": 1,
     "2026-10-16": 12,
-    "2026-12-04": 1
+    "2026-12-04": 2
   },
   "recent": [
+    {
+      "path": "/",
+      "at": "2026-12-04T14:53:03.686Z",
+      "visitorId": "2d444f4a-f6a2-47ca-9692-c91c886da299"
+    },
     {
       "path": "/",
       "at": "2026-12-04T14:50:50.801Z",
